@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XChat | Unchained Communication</title>
+    <link rel="icon" type="image/webp" href="./400x400bb-75.webp">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./styles.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#00f0ff', // Neon Blue
+                            dark: '#008b94',
+                            glow: 'rgba(0, 240, 255, 0.5)',
+                        },
+                        surface: '#0a0d14', // Deep dark background
+                        surface2: '#121826', // Slightly lighter card background
+                        silver: '#e2e8f0',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Import Maps for ES Modules -->
+    <script type="importmap">
+    {
+        "imports": {
+            "react": "https://esm.sh/react@18.3.1",
+            "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+            "lucide-react": "https://esm.sh/lucide-react@0.292.0?deps=react@18.3.1",
+            "framer-motion": "https://esm.sh/framer-motion@10.16.4?deps=react@18.3.1",
+            "./": "./"
+        }
+    }
+    </script>
+</head>
+<body class="bg-surface text-gray-300 font-sans antialiased overflow-x-hidden selection:bg-brand selection:text-black">
+    <div id="root"></div>
+
+    <!-- Load App -->
+    <script type="module" src="./app.jsx"></script>
+</body>
+</html>
